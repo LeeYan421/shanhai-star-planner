@@ -1,2 +1,0 @@
-f17677c88584416cb1c4fdc8fd34b6f50c3db1e9abd9ddd538eed2f22451c587  star-planner-1.3.18-windows-x64.zip
-a7f09c57ec15346a2bd2bd934b865e5adeaf1eb401a3648c72cc3d9c14b43a83  star-planner-1.3.18-windows-x64-setup.exe
