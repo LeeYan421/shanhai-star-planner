@@ -1,0 +1,2 @@
+0cfc331fef243921fea3e3269dd79be41ffc2738585ba3ceb6f916a8d794b84a  star-planner-1.3.20-windows-x64.zip
+892ebee8d7c2ad31c39e8b403cab73d4e27d8d95155e473ed9d0774e95e76649  star-planner-1.3.20-windows-x64-setup.exe
