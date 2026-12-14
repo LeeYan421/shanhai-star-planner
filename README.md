@@ -1,6 +1,6 @@
 # 梧桐山海
 
-妄想山海工具箱，安卓当前版本 **1.3.19**，包含离线星宿配置、账号天赋、词条搭配、变异速查、玄纹、神兵兵魂、伤害计算、资源刷新时钟和悬浮时钟。另提供Windows x64安装包及绿色ZIP。
+妄想山海工具箱，安卓当前版本 **1.3.20**，包含离线星宿配置、账号天赋、词条搭配、变异速查、玄纹、神兵兵魂、伤害计算、资源刷新时钟和悬浮时钟。另提供Windows x64安装包及绿色ZIP。
 
 「山海配方」支持按材料反查武器、装备、宠物食珍和进化丹，展开查看用量和适用宠物。可从首页第二页或悬浮球打开。
 
@@ -38,7 +38,7 @@
 
 [iOS侧载包](https://wutong.leeyan.site/download/ios.ipa)：iOS 16.1及以上，需自行签名安装。
 
-[线路一](https://fastly.jsdelivr.net/gh/LeeYan421/shanhai-star-planner@v1.3.19/releases/star-planner-1.3.19.apk) · [线路二](https://gcore.jsdelivr.net/gh/LeeYan421/shanhai-star-planner@v1.3.19/releases/star-planner-1.3.19.apk) · [线路三](https://cdn.jsdelivr.net/gh/LeeYan421/shanhai-star-planner@v1.3.19/releases/star-planner-1.3.19.apk) · [GitHub Releases](https://github.com/LeeYan421/shanhai-star-planner/releases/latest)
+[Android 安装包](https://wutong.leeyan.site/download/latest.apk) · [GitHub Releases](https://github.com/LeeYan421/shanhai-star-planner/releases/latest)
 
 Android 8.0及以上。下载后覆盖安装以保留方案和勾选进度。可覆盖此前版本，保留本机方案。
 
@@ -50,8 +50,8 @@ Android 8.0及以上。下载后覆盖安装以保留方案和勾选进度。可
 
 ## 本版变化
 
-1. 新增巨兽材料来源查询，可查看对应巨兽和狩猎图。
-2. 新增魂技图鉴，可查看魂技实测数据和获取方式。
+1. 新增血脉天梯榜，支持查看实战榜、虚战榜和分享榜单长图。
+2. 优化安卓版资源刷新时钟的权限引导。
 
 ## 使用提示
 
