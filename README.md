@@ -1,6 +1,6 @@
 # 梧桐山海
 
-妄想山海工具箱，安卓当前版本 **1.3.20**，包含离线星宿配置、账号天赋、词条搭配、变异速查、玄纹、神兵兵魂、伤害计算、资源刷新时钟和悬浮时钟。另提供Windows x64安装包及绿色ZIP。
+妄想山海工具箱，安卓当前版本 **1.4.0**，包含离线星宿配置、账号天赋、词条搭配、变异速查、玄纹、神兵兵魂、伤害计算、资源刷新时钟和悬浮时钟。另提供Windows x64安装包及绿色ZIP。
 
 「山海配方」支持按材料反查武器、装备、宠物食珍和进化丹，展开查看用量和适用宠物。可从首页第二页或悬浮球打开。
 
@@ -36,9 +36,9 @@
 
 [Windows安装包](https://wutong.leeyan.site/download/windows.exe) · [绿色ZIP备用](https://wutong.leeyan.site/download/windows.zip)。安装版与旧绿色版沿用同一本机资料目录。
 
-[iOS侧载包](https://wutong.leeyan.site/download/ios.ipa)：iOS 16.1及以上，需自行签名安装。
+[iOS侧载包](https://wutong.leeyan.site/download/ios.ipa)：iOS 16.1及以上，需自行签名安装；沿用已发布的iOS版本。
 
-[Android 安装包](https://wutong.leeyan.site/download/latest.apk) · [GitHub Releases](https://github.com/LeeYan421/shanhai-star-planner/releases/latest)
+[线路一](https://fastly.jsdelivr.net/gh/LeeYan421/shanhai-star-planner@v1.4.0/releases/star-planner-1.4.0.apk) · [线路二](https://gcore.jsdelivr.net/gh/LeeYan421/shanhai-star-planner@v1.4.0/releases/star-planner-1.4.0.apk) · [线路三](https://cdn.jsdelivr.net/gh/LeeYan421/shanhai-star-planner@v1.4.0/releases/star-planner-1.4.0.apk) · [GitHub Releases](https://github.com/LeeYan421/shanhai-star-planner/releases/latest)
 
 Android 8.0及以上。下载后覆盖安装以保留方案和勾选进度。可覆盖此前版本，保留本机方案。
 
@@ -50,8 +50,10 @@ Android 8.0及以上。下载后覆盖安装以保留方案和勾选进度。可
 
 ## 本版变化
 
-1. 新增血脉天梯榜，支持查看实战榜、虚战榜和分享榜单长图。
-2. 优化安卓版资源刷新时钟的权限引导。
+1. 新增「山海备忘录」，支持纯文字笔记、待办清单与置顶搜索，可在游戏内悬浮查看与切换字号。
+2. 升级悬浮球菜单布局，新增顶部常用固定、四大分类切页（辅助／宠物／人物／生活）与快速筛选。
+3. 优化词条搭配（补充远程武器配件／破界配件与 15 品天衍属性参考）及部分下拉筛选无法重置的问题。
+4. 修复部分星宿求解与变异速查异常，新增免费正版声明，谨防第三方篡改倒卖。
 
 ## 使用提示
 
