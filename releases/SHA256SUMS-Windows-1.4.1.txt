@@ -1,0 +1,2 @@
+3b5568f900b52f2c9b041df69b00fe021934f8b078a41132d2b7500bc7d85c3b  star-planner-1.4.1-windows-x64.zip
+bf510e524f0ea3763916b4ce024c9b8ec7c4e301c23788c75fecb5a6a030140e  star-planner-1.4.1-windows-x64-setup.exe
